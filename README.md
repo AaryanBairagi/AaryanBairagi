@@ -21,6 +21,31 @@
 
 </div>
 
+## GitHub activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=AaryanBairagi&hide_border=true&background=0d0d1a&stroke=7c3aed&ring=6d28d9&fire=a78bfa&currStreakLabel=a78bfa&sideLabels=e2e8f0&currStreakNum=e2e8f0&sideNums=e2e8f0&dates=94a3b8">
+  <img alt="GitHub contribution streak for AaryanBairagi" src="https://github-readme-streak-stats.herokuapp.com/?user=AaryanBairagi&hide_border=true&background=f6f8fa&stroke=c4b5fd&ring=7c3aed&fire=7c3aed&currStreakLabel=6d28d9&sideLabels=1f2328&currStreakNum=1f2328&sideNums=1f2328&dates=59636e">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=AaryanBairagi&bg_color=0d0d1a&color=a78bfa&line=7c3aed&point=c4b5fd&area=true&hide_border=true&area_color=4c1d95">
+  <!-- <img alt="Contribution activity graph for AaryanBairagi" width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AaryanBairagi&bg_color=f6f8fa&color=4c1d95&line=7c3aed&point=6d28d9&area=true&hide_border=true&area_color=c4b5fd"> -->
+</picture>
+
+<picture> 
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AaryanBairagi/AaryanBairagi/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Contribution grid with a snake eating the commits" src="https://raw.githubusercontent.com/AaryanBairagi/AaryanBairagi/output/github-contribution-grid-snake.svg">
+</picture>
+
+![Profile views](https://komarev.com/ghpvc/?username=AaryanBairagi&color=7c3aed&style=flat-square&label=Profile+views)
+![Followers](https://img.shields.io/github/followers/AaryanBairagi?style=flat-square&color=6d28d9&label=Followers)
+![Stars](https://img.shields.io/github/stars/AaryanBairagi?style=flat-square&color=4c1d95&label=Stars)
+
+</div>
+
 ## About
 
 Hello, this is Aaryan Bairagi. I have designed and shipped end-to-end software: event-driven backends, secure APIs, real-time web applications. I care most about the engineering that decides whether a product holds up with real users: fault tolerance, data integrity, security and performance under load. Taking an idea from scratch to something people can actually use, is something that has driven most of what I have done.
@@ -395,30 +420,6 @@ Designed and shipped QuickVid AI, a multi-stage AI video pipeline that turns JSO
 
  </div> -->
 
-## GitHub activity
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=AaryanBairagi&hide_border=true&background=0d0d1a&stroke=7c3aed&ring=6d28d9&fire=a78bfa&currStreakLabel=a78bfa&sideLabels=e2e8f0&currStreakNum=e2e8f0&sideNums=e2e8f0&dates=94a3b8">
-  <img alt="GitHub contribution streak for AaryanBairagi" src="https://github-readme-streak-stats.herokuapp.com/?user=AaryanBairagi&hide_border=true&background=f6f8fa&stroke=c4b5fd&ring=7c3aed&fire=7c3aed&currStreakLabel=6d28d9&sideLabels=1f2328&currStreakNum=1f2328&sideNums=1f2328&dates=59636e">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=AaryanBairagi&bg_color=0d0d1a&color=a78bfa&line=7c3aed&point=c4b5fd&area=true&hide_border=true&area_color=4c1d95">
-  <!-- <img alt="Contribution activity graph for AaryanBairagi" width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AaryanBairagi&bg_color=f6f8fa&color=4c1d95&line=7c3aed&point=6d28d9&area=true&hide_border=true&area_color=c4b5fd"> -->
-</picture>
-
-<picture> 
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AaryanBairagi/AaryanBairagi/output/github-contribution-grid-snake-dark.svg">
-  <img alt="Contribution grid with a snake eating the commits" src="https://raw.githubusercontent.com/AaryanBairagi/AaryanBairagi/output/github-contribution-grid-snake.svg">
-</picture>
-
-![Profile views](https://komarev.com/ghpvc/?username=AaryanBairagi&color=7c3aed&style=flat-square&label=Profile+views)
-![Followers](https://img.shields.io/github/followers/AaryanBairagi?style=flat-square&color=6d28d9&label=Followers)
-![Stars](https://img.shields.io/github/stars/AaryanBairagi?style=flat-square&color=4c1d95&label=Stars)
-
-</div>
 
 ## Current focus
 
